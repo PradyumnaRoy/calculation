@@ -1,0 +1,74 @@
+/* Range Input Styles */
+.range-input-container {
+  background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  padding: 25px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.range-input-container h2 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+.range-inputs {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 15px;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.input-group label {
+  font-weight: 600;
+  color: #555;
+  font-size: 0.95em;
+}
+
+.input-group input {
+  padding: 10px 15px;
+  border: 2px solid #667eea;
+  border-radius: 6px;
+  font-size: 1em;
+  transition: all 0.3s ease;
+  min-width: 100px;
+}
+
+.input-group input:focus {
+  outline: none;
+  border-color: #764ba2;
+  box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.range-info {
+  text-align: center;
+  color: #666;
+  font-size: 0.95em;
+  margin: 0;
+  font-style: italic;
+}
+
+@media (max-width: 768px) {
+  .range-input-container {
+    padding: 15px;
+    margin-bottom: 20px;
+  }
+
+  .range-inputs {
+    gap: 10px;
+  }
+
+  .input-group input {
+    min-width: 80px;
+  }
+}
